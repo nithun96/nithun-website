@@ -160,7 +160,7 @@ nithun-website/
 │   ├── robots.txt                  # Allows all crawlers, points to the sitemap
 │   ├── manifest.webmanifest        # Name, colours and icons for "Add to Home Screen" (served as application/manifest+json)
 │   ├── apple-touch-icon.png        # iPhone home-screen icon (180px); icon-192/512 and icon-maskable-512 for Android
-│   ├── sitemap.xml                 # Generated at build time — do not edit manually
+│   ├── sitemap.xml                 # Generated at build time — not committed (gitignored)
 │   ├── fonts/                      # Self-hosted DM Sans WOFF2 files (see Fonts section)
 │   └── images/
 │       ├── og-nithun.jpg           # Link-preview (Open Graph / Twitter) image

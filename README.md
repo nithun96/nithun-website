@@ -32,7 +32,7 @@ nithun-website/
 ├── public/
 │   ├── favicon.svg                 # Custom NM favicon
 │   ├── robots.txt                  # Allows all crawlers, points to the sitemap
-│   ├── sitemap.xml                 # Generated at build time — do not edit manually
+│   ├── sitemap.xml                 # Generated at build time — not committed (gitignored)
 │   ├── fonts/                      # Self-hosted DM Sans WOFF2 files
 │   └── images/                     # og-nithun.jpg (1200×630 link-preview crop of the archway portrait) + about/ (About page and hero photos) + writing/ (photos in posts, one folder per slug, noindex)
 └── src/
